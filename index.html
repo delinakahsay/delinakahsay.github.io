@@ -97,43 +97,17 @@ h1,h2,h3{text-wrap:balance}
 .nav-resume:hover{opacity:.88}
 
 /* opener */
-.open{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
-      gap:44px; align-items:center; padding-block:40px 0}
-.open-id{display:flex; gap:18px; align-items:center; margin-bottom:16px}
-.avatar{width:76px; height:76px; border-radius:50%; flex:none; object-fit:cover; border:1px solid var(--rule)}
-h1{font-family:var(--display); font-weight:500; font-size:clamp(1.8rem,4.2vw,2.45rem);
-   line-height:1.15; letter-spacing:.055em; margin:0}
-.lede{font-size:19px; line-height:1.55; margin:0 0 16px; max-width:40ch}
+.open{display:flex; gap:32px; align-items:flex-start; padding-block:44px 0}
+.avatar{width:124px; height:124px; border-radius:50%; flex:none; object-fit:cover;
+        border:1px solid var(--rule)}
+.open-say{min-width:0}
+h1{font-family:var(--display); font-weight:500; font-size:clamp(1.9rem,4.6vw,2.6rem);
+   line-height:1.15; letter-spacing:.055em; margin:0 0 16px}
+.prev{font-size:18px; color:var(--fg); margin:0 0 16px; line-height:1.6; max-width:54ch}
+.prev b{color:var(--fg); font-weight:400; border-bottom:1px solid var(--rule)}
 .status{font-size:16px; color:var(--fg2); display:flex; align-items:baseline; gap:9px; margin:0 0 14px}
 .dot{width:6px; height:6px; border-radius:50%; background:var(--accent); flex:none; transform:translateY(-3px)}
-.auth{font-size:14.5px; color:var(--fg2); margin:14px 0 0; line-height:1.5}
-.prev{font-size:15.5px; color:var(--fg2); margin:0; line-height:1.6}
-.prev b{color:var(--fg); font-weight:400; border-bottom:1px solid var(--rule)}
-
-/* agent trace */
-.agent{border:1px solid var(--rule); border-radius:12px; background:var(--soft);
-       padding:15px 16px 13px; min-width:0}
-.agent-top{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:4px}
-.agent-cap{font-family:var(--figs); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase;
-           color:var(--fg2); margin:0}
-.agent-src{font-size:12px; color:var(--dim); margin:0}
-.agent svg{display:block; width:100%; height:auto; overflow:visible}
-.n rect{fill:var(--bg); stroke:var(--rule); stroke-width:1;
-        transition:stroke .35s ease, fill .35s ease}
-.n text{font-family:var(--figs); font-size:10px; letter-spacing:.13em; fill:var(--dim);
-        transition:fill .35s ease}
-.n.done rect{stroke:var(--accent)}
-.n.done text{fill:var(--fg2)}
-.n.on rect{stroke:var(--accent); fill:var(--soft)}
-.n.on text{fill:var(--fg)}
-.e{fill:none; stroke:var(--rule); stroke-width:1.25; stroke-linecap:round}
-.e.on{stroke:var(--accent)}
-.agent-say{min-height:52px; margin:10px 0 0; font-size:14px; line-height:1.5; color:var(--fg2)}
-.agent-say b{font-family:var(--figs); font-weight:400; font-size:10.5px; letter-spacing:.14em;
-             color:var(--accent); display:block; margin-bottom:3px}
-.replay{font-family:var(--body); font-size:13px; background:none; border:0; padding:0;
-        color:var(--fg2); cursor:pointer; border-bottom:1px solid var(--rule)}
-.replay:hover{color:var(--accent); border-color:var(--accent)}
+.auth{font-size:14.5px; color:var(--fg2); margin:0; line-height:1.5}
 
 /* sections */
 .sec{padding-block:46px 0; border-top:1px solid var(--rule); margin-top:46px}
@@ -294,7 +268,6 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
 .js .in{opacity:1; transform:none; clip-path:inset(0 0 0 0)}
 
 @media (max-width:860px){
-  .open{grid-template-columns:1fr; gap:34px}
   .card.feature{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
@@ -319,8 +292,8 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
   .case dt{padding-top:8px}
 }
 @media (max-width:560px){
-  .open{flex-direction:column; gap:18px}
-  .avatar{width:76px; height:76px}
+  .open{flex-direction:column; gap:20px}
+  .avatar{width:104px; height:104px}
   .form-row{grid-template-columns:1fr}
   .ctrl label{width:62px}
 }
@@ -347,43 +320,13 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
   </div>
 
   <header class="open">
-    <div>
-      <div class="open-id">
-        <img class="avatar" src="avatar.jpg" alt="Delina Kahsay" width="76" height="76">
-        <h1>Delina Kahsay</h1>
-      </div>
-      <p class="lede">I find out what people actually need, build it, and make the case for it.</p>
+    <img class="avatar" src="avatar.jpg" alt="Delina Kahsay" width="124" height="124">
+    <div class="open-say">
+      <h1>Delina Kahsay</h1>
+      <p class="prev">Information Systems at <b>George Washington University</b>. Currently building AI products at <b>LawRobo</b>. Previously <b>News Corp</b>, <b>PwC</b>, and <b>Energy Innovation Capital</b>.</p>
       <p class="status"><span class="dot"></span>Graduating December 2026, looking for full-time roles in product, analytics, and technology consulting.</p>
-      <p class="prev">Information Systems at <b>George Washington University</b>. Currently building at <b>LawRobo</b>. Previously <b>News Corp</b>, <b>PwC</b>, and <b>Energy Innovation Capital</b>.</p>
       <p class="auth">Authorized to work in the US without sponsorship. Based in Washington, DC and open to relocating.</p>
     </div>
-
-    <aside class="agent" id="agent">
-      <div class="agent-top">
-        <p class="agent-cap">Agent trace</p>
-        <p class="agent-src"><a href="#projects">one real Olio run</a></p>
-      </div>
-      <svg viewBox="0 0 420 346" role="img" aria-label="A diagram of one Olio agent run: the question leads to a plan, the plan branches into two page reads and a named-brand search, all three feed a guard that refuses any product no search returned, and the guard leads to the answer.">
-        <path class="e" id="e1" d="M210,38 L210,82"></path>
-        <path class="e" id="e2" d="M210,110 C210,134 64,130 64,154"></path>
-        <path class="e" id="e3" d="M210,110 L210,154"></path>
-        <path class="e" id="e4" d="M210,110 C210,134 356,130 356,154"></path>
-        <path class="e" id="e5" d="M64,182 C64,206 210,206 210,230"></path>
-        <path class="e" id="e6" d="M210,182 L210,230"></path>
-        <path class="e" id="e7" d="M356,182 C356,206 210,206 210,230"></path>
-        <path class="e" id="e8" d="M210,258 L210,302"></path>
-
-        <g class="n" id="n0"><rect x="164" y="10"  width="92" height="28" rx="14"></rect><text x="210" y="28" text-anchor="middle">ASK</text></g>
-        <g class="n" id="n1"><rect x="164" y="82"  width="92" height="28" rx="14"></rect><text x="210" y="100" text-anchor="middle">PLAN</text></g>
-        <g class="n" id="n2"><rect x="18"  y="154" width="92" height="28" rx="14"></rect><text x="64"  y="172" text-anchor="middle">READ</text></g>
-        <g class="n" id="n3"><rect x="164" y="154" width="92" height="28" rx="14"></rect><text x="210" y="172" text-anchor="middle">READ</text></g>
-        <g class="n" id="n4"><rect x="310" y="154" width="92" height="28" rx="14"></rect><text x="356" y="172" text-anchor="middle">SEARCH</text></g>
-        <g class="n" id="n5"><rect x="164" y="230" width="92" height="28" rx="14"></rect><text x="210" y="248" text-anchor="middle">GUARD</text></g>
-        <g class="n" id="n6"><rect x="164" y="302" width="92" height="28" rx="14"></rect><text x="210" y="320" text-anchor="middle">ANSWER</text></g>
-      </svg>
-      <p class="agent-say" id="agentSay" aria-live="off"></p>
-      <button class="replay" id="replay" type="button">Replay</button>
-    </aside>
   </header>
 
   <!-- EXPERIENCE -->
@@ -494,7 +437,7 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
       </article>
 
       <article class="card">
-        <p class="tag"><span class="pill">Interactive</span>Analytics &middot; Project lead &middot; Spring 2026</p>
+        <p class="tag">Analytics &middot; Project lead &middot; Spring 2026</p>
         <h3>Ride-Share Pricing</h3>
         <p>637,976 cleaned Boston trips in Databricks. A regression on fare found distance behaving predictably and surge doing the real damage.</p>
         <p class="stack">PySpark, SQL, Databricks, linear regression</p>
@@ -528,7 +471,7 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
       </article>
 
       <article class="card">
-        <p class="tag"><span class="pill">Interactive</span>Web analytics &middot; ISTM 4209 &middot; 2026</p>
+        <p class="tag">Web analytics &middot; ISTM 4209 &middot; 2026</p>
         <h3>Shein Benchmarking</h3>
         <p>Benchmarked Shein against Zara, H&amp;M, ASOS, and Temu across traffic, engagement, and conversion. It wins on attention and loses on the only step that pays: checkout.</p>
         <p class="stack">Funnel analysis, competitive benchmarking, Excel</p>
@@ -782,77 +725,7 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
     fBtn.disabled=false;
   });
 
-  /* agent trace: a replay of one real Olio run */
-  var STEPS=[
-    {n:'n0', e:[],                 k:'ASK',    t:'the best blush brush for cream blush'},
-    {n:'n1', e:['e1'],             k:'PLAN',   t:'find the brands people who know the category actually name, then search those by name'},
-    {n:'n2', e:['e2'],             k:'READ',   t:'realtechniques.com'},
-    {n:'n3', e:['e3'],             k:'READ',   t:'sephora.com'},
-    {n:'n4', e:['e4'],             k:'SEARCH', t:'Rare Beauty Soft Pinch brush'},
-    {n:'n5', e:['e5','e6','e7'],   k:'GUARD',  t:'refuse any product that no search actually returned'},
-    {n:'n6', e:['e8'],             k:'ANSWER', t:'Rare Beauty Soft Pinch. Most of the rest are resale listings.'}
-  ];
-  var say=document.getElementById('agentSay'), replay=document.getElementById('replay'),
-      reduce=window.matchMedia('(prefers-reduced-motion: reduce)'), timers=[], ran=false;
-
-  function edge(id, draw){
-    var p=document.getElementById(id); if(!p) return;
-    var L=p.getTotalLength();
-    if(!draw){ p.style.transition='none'; p.style.strokeDasharray=L; p.style.strokeDashoffset=L;
-               p.classList.remove('on'); p.getBoundingClientRect(); return; }
-    p.classList.add('on');
-    p.style.transition='stroke-dashoffset .5s cubic-bezier(.22,.61,.36,1)';
-    p.style.strokeDashoffset=0;
-  }
-  function clear(){ timers.forEach(clearTimeout); timers=[]; }
-
-  function rest(){ /* final state, everything drawn */
-    clear();
-    STEPS.forEach(function(s){
-      var g=document.getElementById(s.n); g.classList.remove('on'); g.classList.add('done');
-      s.e.forEach(function(id){
-        var p=document.getElementById(id); p.classList.add('on');
-        p.style.transition='none'; p.style.strokeDasharray='none'; p.style.strokeDashoffset=0;
-      });
-    });
-    var last=STEPS[STEPS.length-1];
-    document.getElementById(last.n).classList.add('on');
-    say.innerHTML='<b>'+last.k+'</b>'+last.t;
-  }
-
-  function reset(){
-    clear();
-    STEPS.forEach(function(s){
-      var g=document.getElementById(s.n); g.classList.remove('on','done');
-      s.e.forEach(function(id){ edge(id,false); });
-    });
-    say.innerHTML='';
-  }
-
-  function play(){
-    if(reduce.matches){ rest(); return; }
-    reset();
-    STEPS.forEach(function(s,i){
-      timers.push(setTimeout(function(){
-        var prev=STEPS[i-1]; if(prev){ var pg=document.getElementById(prev.n);
-          pg.classList.remove('on'); pg.classList.add('done'); }
-        s.e.forEach(function(id){ edge(id,true); });
-        var g=document.getElementById(s.n); g.classList.add('on');
-        say.innerHTML='<b>'+s.k+'</b>'+s.t;
-      }, 140+i*760));
-    });
-  }
-
-  replay.addEventListener('click', play);
-  reduce.addEventListener('change', function(){ reduce.matches ? rest() : play(); });
-
-  if(reduce.matches){ rest(); }
-  else if('IntersectionObserver' in window){
-    var ao=new IntersectionObserver(function(es){
-      es.forEach(function(en){ if(en.isIntersecting && !ran){ ran=true; play(); ao.disconnect(); } });
-    },{threshold:.35});
-    ao.observe(document.getElementById('agent'));
-  } else { play(); }
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
 
   /* scroll progress */
   var prog=document.getElementById('prog'), bar=document.querySelector('.bar');
