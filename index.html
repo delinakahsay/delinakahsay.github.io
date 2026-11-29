@@ -3,16 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Delina Kahsay</title>
+<title>Delina Kahsay — Product, Analytics and Technology Consulting</title>
+<link rel="canonical" href="https://delinakahsay.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3A7B'/%3E%3Ctext x='32' y='45' font-family='Georgia,Times New Roman,serif' font-size='33' font-weight='700' fill='%23FAF9F6' text-anchor='middle'%3EDK%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="https://delinakahsay.com/apple-touch-icon.png">
+<meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#12151C" media="(prefers-color-scheme:dark)">
+<meta name="author" content="Delina Kahsay">
 <meta name="description" content="Delina Kahsay: Information Systems at George Washington University. AI product engineering at LawRobo, product strategy and consulting at News Corp and PwC, plus AI products built with GPT and Claude.">
-<meta property="og:title" content="Delina Kahsay">
+<meta property="og:site_name" content="Delina Kahsay">
+<meta property="og:title" content="Delina Kahsay — Product, Analytics and Technology Consulting">
 <meta property="og:description" content="I find out what people actually need, build it, and make the case for it.">
-<meta property="og:image" content="https://delinakahsay.github.io/headshot.jpg">
+<meta property="og:image" content="https://delinakahsay.com/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Delina Kahsay. I find out what people actually need, build it, and make the case for it.">
+<meta property="og:url" content="https://delinakahsay.com/">
 <meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Delina Kahsay — Product, Analytics and Technology Consulting">
+<meta name="twitter:description" content="I find out what people actually need, build it, and make the case for it.">
+<meta name="twitter:image" content="https://delinakahsay.com/og-card.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Delina Kahsay",
+  "url": "https://delinakahsay.com/",
+  "image": "https://delinakahsay.com/headshot.jpg",
+  "email": "mailto:kahdelina@gmail.com",
+  "description": "Information Systems senior at George Washington University working in AI product, analytics, and technology consulting.",
+  "homeLocation": {"@type": "Place", "name": "Washington, DC"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "The George Washington University"},
+  "worksFor": {"@type": "Organization", "name": "LawRobo"},
+  "knowsLanguage": ["English", "Amharic"],
+  "knowsAbout": ["Product management", "Product strategy", "User research", "Data analytics", "SQL", "Python", "PySpark", "Databricks", "LLM integration", "Agentic tool use", "Technology consulting"],
+  "sameAs": [
+    "https://www.linkedin.com/in/delinakahsay",
+    "https://github.com/delinakahsay"
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Alice&family=IBM+Plex+Mono:wght@400&display=swap">
+<script>
+(function(){try{var s=localStorage.getItem('theme');if(s==='dark'||s==='light')document.documentElement.setAttribute('data-theme',s);}catch(e){}
+document.documentElement.classList.add('js');})();
+</script>
 
 <style>
 /* One measured column. Cinzel for names and titles, Alice for every word you read,
@@ -59,16 +97,43 @@ h1,h2,h3{text-wrap:balance}
 .nav-resume:hover{opacity:.88}
 
 /* opener */
-.open{display:flex; gap:26px; align-items:flex-start; padding-block:44px 0}
-.avatar{width:92px; height:92px; border-radius:50%; flex:none; object-fit:cover; border:1px solid var(--rule)}
-h1{font-family:var(--display); font-weight:500; font-size:clamp(1.9rem,4.6vw,2.6rem);
-   line-height:1.15; letter-spacing:.055em; margin:2px 0 14px}
-.lede{font-size:19px; line-height:1.55; margin:0 0 14px; max-width:40ch}
+.open{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+      gap:44px; align-items:center; padding-block:40px 0}
+.open-id{display:flex; gap:18px; align-items:center; margin-bottom:16px}
+.avatar{width:76px; height:76px; border-radius:50%; flex:none; object-fit:cover; border:1px solid var(--rule)}
+h1{font-family:var(--display); font-weight:500; font-size:clamp(1.8rem,4.2vw,2.45rem);
+   line-height:1.15; letter-spacing:.055em; margin:0}
+.lede{font-size:19px; line-height:1.55; margin:0 0 16px; max-width:40ch}
 .status{font-size:16px; color:var(--fg2); display:flex; align-items:baseline; gap:9px; margin:0 0 14px}
 .dot{width:6px; height:6px; border-radius:50%; background:var(--accent); flex:none; transform:translateY(-3px)}
-.auth{font-size:15px; color:var(--fg2); margin:0 0 14px; line-height:1.5}
+.auth{font-size:14.5px; color:var(--fg2); margin:14px 0 0; line-height:1.5}
 .prev{font-size:15.5px; color:var(--fg2); margin:0; line-height:1.6}
 .prev b{color:var(--fg); font-weight:400; border-bottom:1px solid var(--rule)}
+
+/* agent trace */
+.agent{border:1px solid var(--rule); border-radius:12px; background:var(--soft);
+       padding:15px 16px 13px; min-width:0}
+.agent-top{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:4px}
+.agent-cap{font-family:var(--figs); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase;
+           color:var(--fg2); margin:0}
+.agent-src{font-size:12px; color:var(--dim); margin:0}
+.agent svg{display:block; width:100%; height:auto; overflow:visible}
+.n rect{fill:var(--bg); stroke:var(--rule); stroke-width:1;
+        transition:stroke .35s ease, fill .35s ease}
+.n text{font-family:var(--figs); font-size:10px; letter-spacing:.13em; fill:var(--dim);
+        transition:fill .35s ease}
+.n.done rect{stroke:var(--accent)}
+.n.done text{fill:var(--fg2)}
+.n.on rect{stroke:var(--accent); fill:var(--soft)}
+.n.on text{fill:var(--fg)}
+.e{fill:none; stroke:var(--rule); stroke-width:1.25; stroke-linecap:round}
+.e.on{stroke:var(--accent)}
+.agent-say{min-height:52px; margin:10px 0 0; font-size:14px; line-height:1.5; color:var(--fg2)}
+.agent-say b{font-family:var(--figs); font-weight:400; font-size:10.5px; letter-spacing:.14em;
+             color:var(--accent); display:block; margin-bottom:3px}
+.replay{font-family:var(--body); font-size:13px; background:none; border:0; padding:0;
+        color:var(--fg2); cursor:pointer; border-bottom:1px solid var(--rule)}
+.replay:hover{color:var(--accent); border-color:var(--accent)}
 
 /* sections */
 .sec{padding-block:46px 0; border-top:1px solid var(--rule); margin-top:46px}
@@ -162,7 +227,7 @@ h1{font-family:var(--display); font-weight:500; font-size:clamp(1.9rem,4.6vw,2.6
 .details ul{margin:0; padding-left:18px; font-size:15.5px}
 .details li{margin-bottom:3px}
 .sub{color:var(--fg2); font-size:14.5px}
-.skills{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+.skills{display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
         gap:24px; margin-top:34px; padding-top:28px; border-top:1px solid var(--rule)}
 .skills p{margin:0; font-size:15px; color:var(--fg2); line-height:1.55}
 
@@ -192,11 +257,63 @@ h1{font-family:var(--display); font-weight:500; font-size:clamp(1.9rem,4.6vw,2.6
 footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule);
        font-size:14.5px; color:var(--fg2)}
 
+/* featured project */
+.card{position:relative}
+.card.feature{grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
+              gap:12px 30px; align-items:start}
+.f-text{display:flex; flex-direction:column; gap:12px; min-width:0}
+.f-side{display:flex; flex-direction:column; gap:12px; min-width:0}
+
+/* pointer response on static cards */
+.card.tiltable{transition:transform .28s cubic-bezier(.22,.61,.36,1), border-color .25s ease, box-shadow .28s ease;
+               transform-style:preserve-3d; will-change:transform}
+.card.tiltable:hover{border-color:var(--accent); box-shadow:0 10px 30px rgba(20,24,33,.09)}
+.card.tiltable::before{content:""; position:absolute; inset:0; border-radius:inherit; opacity:0;
+  pointer-events:none; transition:opacity .35s ease;
+  background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),
+             color-mix(in srgb, var(--accent) 10%, transparent), transparent 72%)}
+.card.tiltable:hover::before{opacity:1}
+.card.tiltable > *{position:relative}
+
+/* scroll progress + sticky nav */
+.prog{position:fixed; top:0; left:0; height:2px; width:0; background:var(--accent); z-index:60}
+.bar{position:sticky; top:0; z-index:40; background:var(--bg);
+     transition:border-color .25s ease, box-shadow .25s ease;
+     border-bottom:1px solid transparent}
+.bar.stuck{border-bottom-color:var(--rule)}
+.bar nav a.act{color:var(--accent)}
+
+/* scroll reveals (only when JS is on) */
+.js :where(.sec > h2, .sec > .note, .role, .card, .lead,
+            .about, .skills, .contact-grid, footer){
+  opacity:0; transform:translateY(16px); clip-path:inset(0 0 16% 0);
+  transition:opacity .75s cubic-bezier(.22,.61,.36,1),
+             transform .75s cubic-bezier(.22,.61,.36,1),
+             clip-path .75s cubic-bezier(.22,.61,.36,1);
+}
+.js .in{opacity:1; transform:none; clip-path:inset(0 0 0 0)}
+
+@media (max-width:860px){
+  .open{grid-template-columns:1fr; gap:34px}
+  .card.feature{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .js :where(.sec > h2, .sec > .note, .role, .card, .lead,
+              .about, .skills, .contact-grid, footer){
+    opacity:1; transform:none; clip-path:none}
+  .card.tiltable{transform:none!important}
+}
+
 @media (max-width:700px){
-  .bar{flex-wrap:nowrap; gap:12px}
-  .bar nav{flex-wrap:nowrap; overflow-x:auto; min-width:0; scrollbar-width:none; -ms-overflow-style:none}
+  .bar{flex-wrap:nowrap; gap:10px}
+  .bar nav{flex-wrap:nowrap; overflow-x:auto; min-width:0; gap:16px;
+           scrollbar-width:none; -ms-overflow-style:none;
+           -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 22px),transparent);
+                   mask-image:linear-gradient(90deg,#000 calc(100% - 22px),transparent)}
   .bar nav::-webkit-scrollbar{display:none}
-  .bar nav a{white-space:nowrap}
+  .bar nav a{white-space:nowrap; font-size:14px}
+  .themebtn{padding:5px 11px; font-size:13px}
+  .nav-resume{padding:6px 13px; font-size:13px}
   .about, .contact-grid{grid-template-columns:1fr; gap:28px}
   .case{grid-template-columns:1fr; gap:2px 0}
   .case dt{padding-top:8px}
@@ -211,6 +328,7 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
 </style>
 </head>
 <body>
+<div class="prog" id="prog"></div>
 
 <div class="wrap">
 
@@ -229,14 +347,43 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
   </div>
 
   <header class="open">
-    <img class="avatar" src="avatar.jpg" alt="Delina Kahsay" width="92" height="92">
     <div>
-      <h1>Delina Kahsay</h1>
+      <div class="open-id">
+        <img class="avatar" src="avatar.jpg" alt="Delina Kahsay" width="76" height="76">
+        <h1>Delina Kahsay</h1>
+      </div>
       <p class="lede">I find out what people actually need, build it, and make the case for it.</p>
       <p class="status"><span class="dot"></span>Graduating December 2026, looking for full-time roles in product, analytics, and technology consulting.</p>
-      <p class="auth">Authorized to work in the US without sponsorship. Based in Washington, DC and open to relocating.</p>
       <p class="prev">Information Systems at <b>George Washington University</b>. Currently building at <b>LawRobo</b>. Previously <b>News Corp</b>, <b>PwC</b>, and <b>Energy Innovation Capital</b>.</p>
+      <p class="auth">Authorized to work in the US without sponsorship. Based in Washington, DC and open to relocating.</p>
     </div>
+
+    <aside class="agent" id="agent">
+      <div class="agent-top">
+        <p class="agent-cap">Agent trace</p>
+        <p class="agent-src"><a href="#projects">one real Olio run</a></p>
+      </div>
+      <svg viewBox="0 0 420 346" role="img" aria-label="A diagram of one Olio agent run: the question leads to a plan, the plan branches into two page reads and a named-brand search, all three feed a guard that refuses any product no search returned, and the guard leads to the answer.">
+        <path class="e" id="e1" d="M210,38 L210,82"></path>
+        <path class="e" id="e2" d="M210,110 C210,134 64,130 64,154"></path>
+        <path class="e" id="e3" d="M210,110 L210,154"></path>
+        <path class="e" id="e4" d="M210,110 C210,134 356,130 356,154"></path>
+        <path class="e" id="e5" d="M64,182 C64,206 210,206 210,230"></path>
+        <path class="e" id="e6" d="M210,182 L210,230"></path>
+        <path class="e" id="e7" d="M356,182 C356,206 210,206 210,230"></path>
+        <path class="e" id="e8" d="M210,258 L210,302"></path>
+
+        <g class="n" id="n0"><rect x="164" y="10"  width="92" height="28" rx="14"></rect><text x="210" y="28" text-anchor="middle">ASK</text></g>
+        <g class="n" id="n1"><rect x="164" y="82"  width="92" height="28" rx="14"></rect><text x="210" y="100" text-anchor="middle">PLAN</text></g>
+        <g class="n" id="n2"><rect x="18"  y="154" width="92" height="28" rx="14"></rect><text x="64"  y="172" text-anchor="middle">READ</text></g>
+        <g class="n" id="n3"><rect x="164" y="154" width="92" height="28" rx="14"></rect><text x="210" y="172" text-anchor="middle">READ</text></g>
+        <g class="n" id="n4"><rect x="310" y="154" width="92" height="28" rx="14"></rect><text x="356" y="172" text-anchor="middle">SEARCH</text></g>
+        <g class="n" id="n5"><rect x="164" y="230" width="92" height="28" rx="14"></rect><text x="210" y="248" text-anchor="middle">GUARD</text></g>
+        <g class="n" id="n6"><rect x="164" y="302" width="92" height="28" rx="14"></rect><text x="210" y="320" text-anchor="middle">ANSWER</text></g>
+      </svg>
+      <p class="agent-say" id="agentSay" aria-live="off"></p>
+      <button class="replay" id="replay" type="button">Replay</button>
+    </aside>
   </header>
 
   <!-- EXPERIENCE -->
@@ -310,7 +457,28 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
 
     <div class="grid">
 
-      <article class="card">
+      <article class="card feature tiltable">
+        <div class="f-text">
+          <p class="tag"><span class="pill">Live</span>Built independently &middot; 2026</p>
+          <h3>Olio</h3>
+          <p>An AI shopping assistant built to test one question: can describing what you want replace keyword search? It runs as a tool-calling agent loop rather than a fixed pipeline, so the model decides when to read, how many times to search, and what is worth showing. It learns which brands people who know a category actually name, then searches those by name, which is the difference between a recommendation and the top of a paid-placement feed.</p>
+          <p>Every correctness rule is enforced in the server, not asked for in the prompt. Presenting a product without searching is refused. Answering in prose while holding real results is refused. Fourteen guards, each one traceable to a failure I watched happen, behind 35 tests.</p>
+        </div>
+        <div class="f-side">
+          <a class="unfurl" href="https://olio-com.vercel.app/" target="_blank" rel="noopener">
+            <img src="olio-preview.jpg" alt="Olio answering &quot;the best blush brush for cream blush&quot;. The reply names the Rare Beauty Soft Pinch brush as the standout and warns that most options are resale listings. Above the results it shows which brands it searched for by name and which sites it read, including realtechniques.com and sephora.com." width="1200" height="648" loading="lazy">
+            <span class="u-meta">
+              <span class="u-host">olio-com.vercel.app</span>
+              <span class="u-title">Olio</span>
+              <span class="u-desc">Tell Olio what you're looking for in your own words. It searches the web and organizes the best options for you.</span>
+            </span>
+          </a>
+          <p class="stack">React, Node serverless, OpenAI tool calling, Tavily, SerpAPI, Supabase, Vercel</p>
+          <p class="links"><a href="https://olio-com.vercel.app/" target="_blank" rel="noopener">Open Olio</a><a href="https://github.com/delinakahsay/olio.com" target="_blank" rel="noopener">View code</a></p>
+        </div>
+      </article>
+
+      <article class="card tiltable">
         <p class="tag">In development &middot; Co-team lead &middot; Capstone</p>
         <h3>Campus Filing</h3>
         <p>A tax guidance site for college students filing for the first time: a filing plan walkthrough, a refund estimator, deadlines, and guides for gig income, multi-state, and international students. Built for a six-person capstone team with GW as the client. I co-lead the team and write all of the code.</p>
@@ -381,24 +549,7 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
         </div>
       </article>
 
-      <article class="card">
-        <p class="tag">Live &middot; Built independently &middot; 2026</p>
-        <h3>Olio</h3>
-        <p>An AI shopping assistant built to test one question: can describing what you want replace keyword search? It runs as a tool-calling agent loop rather than a fixed pipeline, so the model decides when to read, how many times to search, and what is worth showing. Reading first is what makes it work. It learns which brands people who know a category actually name, then searches those by name instead of describing the thing, which is the difference between a recommendation and the top of a paid-placement feed.</p>
-        <p>Every correctness rule is enforced in the server, not asked for in the prompt. It described products that had never come back from a search, so presenting without searching is refused. It answered in prose while holding real results, so that is refused too. Fourteen guards, each one traceable to a failure I watched happen, behind 35 tests.</p>
-        <p class="stack">React, Node serverless, OpenAI tool calling, Tavily, SerpAPI, Supabase, Vercel</p>
-        <a class="unfurl" href="https://olio-com.vercel.app/" target="_blank" rel="noopener">
-          <img src="olio-preview.jpg" alt="Olio answering &quot;the best blush brush for cream blush&quot;. The reply names the Rare Beauty Soft Pinch brush as the standout and warns that most options are resale listings. Above the results it shows which brands it searched for by name and which sites it read, including realtechniques.com and sephora.com." width="1200" height="648" loading="lazy">
-          <span class="u-meta">
-            <span class="u-host">olio-com.vercel.app</span>
-            <span class="u-title">Olio</span>
-            <span class="u-desc">Tell Olio what you're looking for in your own words. It searches the web and organizes the best options for you.</span>
-          </span>
-        </a>
-        <p class="links"><a href="https://github.com/delinakahsay/olio.com" target="_blank" rel="noopener">View code</a></p>
-      </article>
-
-      <article class="card">
+      <article class="card tiltable">
         <p class="tag">Working prototype &middot; Co-builder</p>
         <h3>ForgeLink</h3>
         <p>An AI sourcing assistant for construction and engineering buyers, co-built with a civil engineering friend. Buyers describe what they need in plain language; a Claude agent searches a multi-region catalog, compares landed cost and delivery time instead of sticker price, and files requests for quote. It is instructed never to invent listings.</p>
@@ -406,15 +557,13 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
         <p class="links"><a href="https://github.com/delinakahsay/forgelink" target="_blank" rel="noopener">View code</a></p>
       </article>
 
-      <article class="card">
+      <article class="card tiltable">
         <p class="tag">In development &middot; Solo</p>
         <h3>Blue Ledger</h3>
         <p>A financial document processor. Upload an invoice, receipt, or bank statement and the Claude API extracts vendor, dates, line items, and totals into a ledger view with a plain-English summary. Schema-enforced output keeps the data well-formed, and anything unclear is flagged as an auditor's note instead of guessed. Documents are never stored.</p>
         <p class="stack">JavaScript, Node.js, Claude API, structured outputs</p>
         <p class="links"><a href="https://github.com/delinakahsay/blueledger" target="_blank" rel="noopener">View code</a></p>
       </article>
-
-      
 
     </div>
   </section>
@@ -437,9 +586,9 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
     </article>
 
     <article class="lead">
-      <div class="role-top"><h3>Chapter Founder and President, ColorStack at GW</h3><span class="when">Jan 2026 &ndash; Present</span></div>
-      <p class="org">George Washington University</p>
-      <p class="plain">I started GW's chapter after watching classmates miss recruiting cycles nobody had told them about. So far that means an interest list of 100+ students and a route into the mentorship, recruiting pipelines, and industry contacts ColorStack's national network opens up for Black and Latinx computing students.</p>
+      <div class="role-top"><h3>Chapter Founder, ColorStack at GW</h3><span class="when">Jan 2026 &ndash; Present</span></div>
+      <p class="org">George Washington University <span class="sub">&middot; chapter in formation</span></p>
+      <p class="plain">I'm starting GW's chapter after watching classmates miss recruiting cycles nobody had told them about. So far that means an interest list of 100+ students and a route into the mentorship, recruiting pipelines, and industry contacts ColorStack's national network opens up for Black and Latinx computing students.</p>
       <ul class="facts">
         <li><b>100+</b>students on the chapter interest list</li>
       </ul>
@@ -530,6 +679,8 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
           <label for="f-message">Message</label>
           <textarea id="f-message" name="message" rows="5" required></textarea>
         </div>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true"
+               style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <button type="submit" class="btn" id="formBtn">Send message</button>
         <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
       </form>
@@ -602,7 +753,10 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
   function isDark(){ var a=document.documentElement.getAttribute('data-theme'); return a?a==='dark':sysDark(); }
   function sync(){ btn.textContent=isDark()?'Light':'Dark'; }
   btn.addEventListener('click',function(){
-    document.documentElement.setAttribute('data-theme', isDark()?'light':'dark'); sync();
+    var next=isDark()?'light':'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try{ localStorage.setItem('theme', next); }catch(err){}
+    sync();
   });
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',sync);
 
@@ -612,6 +766,7 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
       fMsg=document.getElementById('formMsg');
   form.addEventListener('submit', async function(e){
     e.preventDefault();
+    if(form.elements._gotcha && form.elements._gotcha.value){ form.reset(); return; }
     fBtn.disabled=true; fMsg.textContent='Sending...';
     try{
       var res=await fetch('https://formspree.io/f/mojbgeed',{
@@ -626,6 +781,131 @@ footer{padding-block:46px 72px; margin-top:46px; border-top:1px solid var(--rule
     }
     fBtn.disabled=false;
   });
+
+  /* agent trace: a replay of one real Olio run */
+  var STEPS=[
+    {n:'n0', e:[],                 k:'ASK',    t:'the best blush brush for cream blush'},
+    {n:'n1', e:['e1'],             k:'PLAN',   t:'find the brands people who know the category actually name, then search those by name'},
+    {n:'n2', e:['e2'],             k:'READ',   t:'realtechniques.com'},
+    {n:'n3', e:['e3'],             k:'READ',   t:'sephora.com'},
+    {n:'n4', e:['e4'],             k:'SEARCH', t:'Rare Beauty Soft Pinch brush'},
+    {n:'n5', e:['e5','e6','e7'],   k:'GUARD',  t:'refuse any product that no search actually returned'},
+    {n:'n6', e:['e8'],             k:'ANSWER', t:'Rare Beauty Soft Pinch. Most of the rest are resale listings.'}
+  ];
+  var say=document.getElementById('agentSay'), replay=document.getElementById('replay'),
+      reduce=window.matchMedia('(prefers-reduced-motion: reduce)'), timers=[], ran=false;
+
+  function edge(id, draw){
+    var p=document.getElementById(id); if(!p) return;
+    var L=p.getTotalLength();
+    if(!draw){ p.style.transition='none'; p.style.strokeDasharray=L; p.style.strokeDashoffset=L;
+               p.classList.remove('on'); p.getBoundingClientRect(); return; }
+    p.classList.add('on');
+    p.style.transition='stroke-dashoffset .5s cubic-bezier(.22,.61,.36,1)';
+    p.style.strokeDashoffset=0;
+  }
+  function clear(){ timers.forEach(clearTimeout); timers=[]; }
+
+  function rest(){ /* final state, everything drawn */
+    clear();
+    STEPS.forEach(function(s){
+      var g=document.getElementById(s.n); g.classList.remove('on'); g.classList.add('done');
+      s.e.forEach(function(id){
+        var p=document.getElementById(id); p.classList.add('on');
+        p.style.transition='none'; p.style.strokeDasharray='none'; p.style.strokeDashoffset=0;
+      });
+    });
+    var last=STEPS[STEPS.length-1];
+    document.getElementById(last.n).classList.add('on');
+    say.innerHTML='<b>'+last.k+'</b>'+last.t;
+  }
+
+  function reset(){
+    clear();
+    STEPS.forEach(function(s){
+      var g=document.getElementById(s.n); g.classList.remove('on','done');
+      s.e.forEach(function(id){ edge(id,false); });
+    });
+    say.innerHTML='';
+  }
+
+  function play(){
+    if(reduce.matches){ rest(); return; }
+    reset();
+    STEPS.forEach(function(s,i){
+      timers.push(setTimeout(function(){
+        var prev=STEPS[i-1]; if(prev){ var pg=document.getElementById(prev.n);
+          pg.classList.remove('on'); pg.classList.add('done'); }
+        s.e.forEach(function(id){ edge(id,true); });
+        var g=document.getElementById(s.n); g.classList.add('on');
+        say.innerHTML='<b>'+s.k+'</b>'+s.t;
+      }, 140+i*760));
+    });
+  }
+
+  replay.addEventListener('click', play);
+  reduce.addEventListener('change', function(){ reduce.matches ? rest() : play(); });
+
+  if(reduce.matches){ rest(); }
+  else if('IntersectionObserver' in window){
+    var ao=new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting && !ran){ ran=true; play(); ao.disconnect(); } });
+    },{threshold:.35});
+    ao.observe(document.getElementById('agent'));
+  } else { play(); }
+
+  /* scroll progress */
+  var prog=document.getElementById('prog'), bar=document.querySelector('.bar');
+  function onScroll(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    prog.style.width=(h>0 ? (window.scrollY/h)*100 : 0)+'%';
+    bar.classList.toggle('stuck', window.scrollY>10);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll, {passive:true});
+  onScroll();
+
+  /* scroll reveals */
+  var rv=document.querySelectorAll('.sec > h2, .sec > .note, .role, .card, .lead, .about, .skills, .contact-grid, footer');
+  if('IntersectionObserver' in window && !reduce.matches){
+    var ro=new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); ro.unobserve(en.target); } });
+    },{threshold:.12, rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){ ro.observe(el); });
+  } else {
+    rv.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* active section in the nav */
+  var links={}, secs=[].slice.call(document.querySelectorAll('.sec'));
+  [].forEach.call(document.querySelectorAll('.bar nav a'), function(a){ links[a.getAttribute('href').slice(1)]=a; });
+  if('IntersectionObserver' in window && secs.length){
+    var so=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        var a=links[en.target.id]; if(!a) return;
+        if(en.isIntersecting){
+          for(var k in links) links[k].classList.remove('act');
+          a.classList.add('act');
+        }
+      });
+    },{rootMargin:'-18% 0px -70% 0px'});
+    secs.forEach(function(s){ so.observe(s); });
+  }
+
+  /* pointer response on static cards */
+  var fine=window.matchMedia('(hover: hover) and (pointer: fine)');
+  if(fine.matches && !reduce.matches){
+    [].forEach.call(document.querySelectorAll('.card.tiltable'), function(c){
+      c.addEventListener('pointermove', function(e){
+        var r=c.getBoundingClientRect(), x=(e.clientX-r.left)/r.width, y=(e.clientY-r.top)/r.height;
+        c.style.setProperty('--mx', (x*100)+'%');
+        c.style.setProperty('--my', (y*100)+'%');
+        c.style.transform='perspective(900px) rotateY('+((x-.5)*3.2).toFixed(2)+
+                          'deg) rotateX('+((.5-y)*3.2).toFixed(2)+'deg) translateY(-2px)';
+      });
+      c.addEventListener('pointerleave', function(){ c.style.transform=''; });
+    });
+  }
 
   sync(); rs(); sh();
 })();
